@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="es" data-bs-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Congreso de Ingenierías</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top" style="background-color: #78c3a0;">
+    <div class="container">
+      <!-- Brand / Logo -->
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="#" style="transition: transform 0.3s ease;"
+        onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+        <img src="images/udl.png" class="img-fluid me-2" style="max-height: 40px;" alt="UDL logo">
+        5to Congreso de Ingenierías
+      </a>
+
+      <!-- Toggler button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mainMenu"
+        aria-controls="mainMenu" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Offcanvas menu -->
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="mainMenu">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title">Menú</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"
+            style="transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)';"
+            onmouseout="this.style.transform='scale(1)';"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#hero" style="transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)';"
+                onmouseout="this.style.transform='scale(1)';">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#participantes" style="transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)';"
+                onmouseout="this.style.transform='scale(1)';">Participantes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#charlas" style="transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)';"
+                onmouseout="this.style.transform='scale(1)';">Charlas</a></li>
+            <li class="nav-item"><a class="nav-link" href="#agenda" style="transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)';"
+                onmouseout="this.style.transform='scale(1)';">Agenda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#speakers" style="transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)';"
+                onmouseout="this.style.transform='scale(1)';">Speakers</a></li>
+                <li class="nav-item"><a class="nav-link" href="#ubicacion" style="transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)';"
+                onmouseout="this.style.transform='scale(1)';">Ubicación</a></li>
+            <li class="nav-item"><a class="nav-link" href="#registro" style="transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)';"
+                onmouseout="this.style.transform='scale(1)';">Registro</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <style>
+    /* Background image */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      /* makes hero full screen height */
+      overflow: hidden;
+    }
+
+    #hero #last_congress {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: translate(-50%, -50%);
+      z-index: 0;
+      opacity: 0.5;
+      /* dims image */
+    }
+
+    /* Content container on top of image */
+    #hero .container {
+      position: relative;
+      z-index: 1;
+      /* makes text appear above image */
+      text-align: center;
+      /* center horizontally */
+      display: flex;
+      /* enables vertical centering */
+      flex-direction: column;
+      justify-content: center;
+      /* vertical alignment */
+      align-items: center;
+      /* horizontal alignment */
+      min-height: 100vh;
+      /* full viewport height */
+      /* optional: white text over image */
+    }
+  </style>
+
+  <!-- HERO -->
+  <section id="hero">
+    <img src="images/final_evento.jpg" id="last_congress" alt="Fondo del evento">
+
+    <div class="container">
+
+
+      <style>
+        .logo-link {
+          transition: transform 0.3s ease;
+          text-decoration: none;
+          color: inherit;
+        }
+
+        .logo-link:hover {
+          transform: scale(1.05);
+        }
+
+        .slogan {
+          font-size: 1.5rem;
+          font-weight: 500;
+          text-align: center;
+        }
+      </style>
+      <a href="https://www.universidaddeleon.edu.mx/" target="_blank"
+        class="d-flex flex-column align-items-center logo-link">
+        <img src="images/UDL_LogotipoNegro.png" class="img-fluid" style="max-height: 100px;" alt="Logo UDL">
+        <span class="slogan mt-2">"Saber para Servir, Servir para Progresar"</span>
+      </a>
+      <h1 class="display-5 fw-bold">Conectando Inteligencia, Diseño y Colaboración</h1>
+      <p class="lead">
+        <strong>El congreso más importante del año. Explorando los datos donde el Diseño y la Colaboración se
+          encuentran.
+        </strong>
+      </p>
+      <div class="d-flex gap-2 justify-content-center">
+        <a href="#registro" class="btn btn-primary" style="transition: transform 0.3s ease;"
+          onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">Regístrate</a>
+        <a href="#charlas" class="btn btn-outline-light" style="transition: transform 0.3s ease;"
+          onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">Ver
+          charlas</a>
+      </div>
+
+    </div>
+  </section>
+  <section id="participantes">
+    <div class="container text-center py-5" style="background-color: #3da88f; color: #fff;">
+
+      <div class="row text-center">
+        <h2 class="mb-2">5to Congreso de Ingenierías</h2>
+        <p class="lead mb-1">28 de Noviembre de 2025 | Universidad de León, Guanajuato</p>
+        <p class="mb-4">Explora las últimas tendencias en ingeniería, diseño y tecnología en un evento único que reúne a
+          expertos y profesionales del sector.</p>
+
+      </div>
+
+
+
+      <img src="images/5to_congreso.jpeg" class="img-fluid rounded shadow mb-4" alt="Imagen del 5to Congreso"
+        style="transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)';"
+        onmouseout="this.style.transform='scale(1)';">
+
+      <h2 class="mt-4">Carreras Participantes</h2>
+
+
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="https://www.universidaddeleon.edu.mx/educacion/licenciaturas/ingenieria-electromecanica-industrial"
+          class="text-white text-decoration-none d-flex align-items-center gap-2"
+          style="transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)';"
+          onmouseout="this.style.transform='scale(1)';">
+          <img src="images/electromecanica.png" alt="Ingeniería Electromecánica" style="height: 100px;"><br>
+          Ingeniería Electromecánica
+        </a>
+        <a href="https://www.universidaddeleon.edu.mx/educacion/licenciaturas/ingenieria-mecatronica"
+          class="text-white text-decoration-none d-flex align-items-center gap-2"
+          style="transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)';"
+          onmouseout="this.style.transform='scale(1)';">
+          <img src="images/mecatronica.png" alt="Ingeniería en Mecatrónica" style="height: 100px;">
+          Ingeniería en Mecatrónica
+        </a>
+        <a href="https://www.universidaddeleon.edu.mx/educacion/licenciaturas/ingenieria-en-computacion"
+          class="text-white text-decoration-none d-flex align-items-center gap-2"
+          style="transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)';"
+          onmouseout="this.style.transform='scale(1)';">
+          <img src="images/computación.png" alt="Ingeniería en Sistemas Computacionales" style="height: 100px;">
+          Ingeniería en Sistemas Computacionales
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARLAS (CARDS EN GRID) -->
+  <section id="charlas" class="py-5">
+    <div class="container">
+      <h2 class="mb-4">Charlas destacadas <span class="badge text-bg-success" style="transition: transform 0.3s ease;"
+          onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">Nuevo</span>
+      </h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <!-- Repite esta card con contenido real -->
+        <div class="col">
+          <div class="card h-100" style="transition: transform 0.3s ease;"
+            onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+            <img src="images\colin.jpeg" class="card-img-top" alt="Portada charla 1">
+            <div class="card-body">
+              <h5 class="card-title">Conferencia 1</h5>
+              <h6>IA Industrial Cibersegura</h6>
+              <p class="card-text">Ing. Oscar Colin Cortes
+                Cybersecurity Leader (America´s) SIEMENS</p>
+              <span class="badge text-bg-primary">Cyberseguridad</span>
+            </div>
+            <div class="card-footer bg-transparent">
+              <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalCharla1">Más
+                info</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100" style="transition: transform 0.3s ease;"
+            onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+            <img src="images\coxca.jpeg" class="card-img-top" alt="Portada charla 1">
+            <div class="card-body">
+              <h5 class="card-title">Conferencia 2
+              </h5>
+              <h6>Inspekto: Inteligencia Artificial con ADN Industria</h6>
+              <p class="card-text">Gilberto Coxca
+                Siemens Factory Automation</p>
+              <span class="badge text-bg-primary">Inteligencia Artificial</span>
+            </div>
+            <div class="card-footer bg-transparent">
+              <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalCharla2">Más
+                info</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100" style="transition: transform 0.3s ease;"
+            onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+            <img src="images\sanchez.jpeg" class="card-img-top" alt="Portada charla 1">
+            <div class="card-body">
+              <h5 class="card-title">Conferencia 3</h5>
+              <h6>Robots Colaborativos</h6>
+              <p class="card-text">Billy Sánchez Olivares
+                Project Manager Comercial Robótica León
+                GUREGO</p>
+              <span class="badge text-bg-primary">Robotica</span>
+            </div>
+            <div class="card-footer bg-transparent">
+              <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalCharla3">Más
+                info</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ... más .col con cards -->
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENDA (ACCORDION) -->
+  <section id="agenda" class="py-5 bg-light">
+    <div class="container ">
+      <h2 class="mb-4">Agenda y Cronograma</h2>
+      <p>Desde la inauguración hasta las conferencias, talleres y momentos de networking, cada bloque de la agenda te
+        permitirá aprovechar al máximo este evento, fomentando la colaboración, la innovación y la creatividad.
+
+        Consulta los horarios y detalles de cada actividad para organizar tu participación y no perderte ninguna de las
+        experiencias clave del congreso. ¡Prepárate para vivir un día lleno de inspiración y conocimiento!</p>
+      <div class="accordion" id="agendaAcc">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="day1h">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#day1"
+              aria-expanded="true">28 de Noviembre de 2025</button>
+          </h2>
+          <div id="day1" class="accordion-collapse collapse show" data-bs-parent="#agendaAcc">
+            <div class="accordion-body">
+              <ul class="list-group">
+                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
+                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+                  <span>7:00 am - 7:30 am Registro</span><span class="badge text-bg-secondary">Lobby</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
+                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+                  <span>7:45 am - 8:00 am Inauguración</span><span class="badge text-bg-info">Salón Principal</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
+                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+                  <span>8:00 am - 8:45 am Conferencia 1</span><span class="badge text-bg-info">Salón Principal</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
+                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+                  <span>9:00 am - 9:30 am Desayuno</span><span class="badge text-bg-info">Mesas</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
+                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+                  <span>9:45 am - 10:30 am Conferencia 2</span><span class="badge text-bg-info">Salón Principal</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
+                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+                  <span>10:45 am - 11:30 am Conferencia 3</span><span class="badge text-bg-info">Salón Principal</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
+                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+                  <span>11:45 am - 12:15 pm Receso</span><span class="badge text-bg-info">Alrededores</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
+                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+                  <span>12:15 am - 14:00 pm Talleres</span><span class="badge text-bg-info">Salas de Talleres</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
+                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+                  <span>14:00 pm - 14:30 pm Clausura, Rifa y Toma de Fotografía</span><span
+                    class="badge text-bg-info">Lobby</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- Día 2... -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SPEAKERS (LIST O CARDS) -->
+  <section id="talleres" class="py-5">
+    <div class="container ">
+      <h2 class="mb-4">Talleres </h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100" style="transition: transform 0.3s ease;"
+            onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+            <img src="images\martinez.jpeg" class="card-img-top" alt="Foto ponente A">
+            <div class="card-body">
+              <h5 class="card-title">Taller 1<span class="badge text-bg-warning">Simulación con SolidWorks</span></h5>
+              <p class="card-text">Hugo Martínez Zepeda
+                CRE Aplication Engineer Mexico & Latam
+                VIAS 3D.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Más speakers -->
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100" style="transition: transform 0.3s ease;"
+            onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+            <img src="images\macias.jpeg" class="card-img-top" alt="Foto ponente A">
+            <div class="card-body">
+              <h5 class="card-title">Taller 2<span class="badge text-bg-warning">Ciencia de Datos</span></h5>
+              <p class="card-text">Dr. Ricardo Macías Jamaica
+                Departamento de Ingeniería Química
+                TECNM- Campus Celaya</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100" style="transition: transform 0.3s ease;"
+            onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+            <img src="images\ferro.jpeg" class="card-img-top" alt="Foto ponente A">
+            <div class="card-body">
+              <h5 class="card-title">Taller 3<span class="badge text-bg-warning">Neuronas Artificiales</span></h5>
+              <p class="card-text">Ing. Rodolfo Ferro
+                Desarrollador de Inteligencia Artificial y Block Chain
+                GameCoder Studios</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100" style="transition: transform 0.3s ease;"
+            onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+            <img src="images\alvarez.jpeg" class="card-img-top" alt="Foto ponente A">
+            <div class="card-body">
+              <h5 class="card-title">Taller 4<span class="badge text-bg-warning">Manufactura Aditiva</span></h5>
+              <p class="card-text">Ing. José Emmanuel Álvarez Camarena
+                Ingeniero de Proyecto Tecnología a Bordo
+                Flecha Amarilla</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .carousel-inner img {
+      width: 100%;
+      /* or 400px, or whatever height you prefer */
+      object-fit: cover;
+      /* crops without stretching */
+      border-radius: 8px;
+      /* optional */
+    }
+  </style>
+
+  <!-- CAROUSEL -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4">Galería</h2>
+      <p>Revive los momentos más destacados del 4to congreso de ingenierías.
+
+        En esta galería encontrarás una selección de imágenes que reflejan el compromiso, la creatividad y la
+        colaboración de todos los participantes.</p>
+      <div id="galeria" class="carousel slide" data-bs-ride="carousel" style="transition: transform 0.3s ease;"
+        onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+        <div class="carousel-inner rounded shadow">
+          <div class="carousel-item active">
+            <img src="images\foto_segundo_congreso_22.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+          <div class="carousel-item">
+            <img src="images\foto_segundo_congreso_24.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+          <div class="carousel-item">
+            <img src="images\foto_segundo_congreso_27.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+          <div class="carousel-item">
+            <img src="images\foto_segundo_congreso_26.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+          <div class="carousel-item">
+            <img src="images\foto_segundo_congreso_31.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+
+          <div class="carousel-item">
+            <img src="images\foto_segundo_congreso_32.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+
+          <div class="carousel-item">
+            <img src="images\foto_segundo_congreso_33.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+          <div class="carousel-item">
+            <img src="images\foto_segundo_congreso_34.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+
+          <div class="carousel-item">
+            <img src="images\foto_segundo_congreso_23.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+          <div class="carousel-item">
+            <img src="images\foto_segundo_congreso_38.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+          <div class="carousel-item">
+            <img src="images\foto_segundo_congreso_20.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+
+          <div class="carousel-item">
+            <img src="images\foto_segundo_congreso_18.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+
+          <div class="carousel-item">
+            <img src="images\foto_segundo_congreso_21.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#galeria" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span><span
+            class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#galeria" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span><span
+            class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </div><br>
+
+    <div class="container">
+      <h2 class="text-start mb-5">Más fotos</h2>
+      <p>
+        Cada fotografía cuenta una historia.
+        Así vivimos el 4to congreso de ingenierías un espacio de intercambio, aprendizaje y conexión entre mentes
+        creativas y apasionadas por el diseño y la colaboración. </p>
+
+      <div class="row g-4 justify-content-center">
+        <!-- CARD 1 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm overflow-hidden" style="transition: transform 0.3s ease;"
+            onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+            <div class="ratio ratio-4x3">
+              <img src="images/foto_segundo_congreso_13.jpeg" class="img-fluid rounded" alt="Yale Library">
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title">Conectando mentes, creando posibilidades</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm overflow-hidden" style="transition: transform 0.3s ease;"
+            onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+            <div class="ratio ratio-4x3">
+              <img src="images/foto_segundo_congreso_7.jpeg" class="img-fluid rounded" alt="Yale Library">
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title">Cada conversación es una oportunidad para innovar.</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm overflow-hidden" style="transition: transform 0.3s ease;"
+            onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+            <div class="ratio ratio-4x3">
+              <img src="images/foto_segundo_congreso_9.jpeg" class="img-fluid rounded" alt="Yale Library">
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title">Momento de colaboración en el congreso</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- Repeat more cards as needed... -->
+        <div class="col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm overflow-hidden" style="transition: transform 0.3s ease;"
+            onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+            <div class="ratio ratio-4x3">
+              <img src="images\foto_segundo_congreso_11.jpeg" class="img-fluid rounded" alt="Yale Library">
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title">Participantes compartiendo ideas y experiencias.</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm overflow-hidden" style="transition: transform 0.3s ease;"
+            onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
+            <div class="ratio ratio-4x3">
+              <img src="images\foto_segundo_congreso_14.jpeg" class="img-fluid rounded" alt="Yale Library">
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title">Pequeños momentos, grandes descubrimientos</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  
+  <section id="ubicacion" class="py-5">
+    <div class="container">
+      <h2 class="mb-4 text-center">Ubicación</h2>
+      <p class="text-center">Boulevard Adolfo López Mateos 1102 Ote., León de los Aldama, Guanajuato</p>
+      <div class="map-responsive">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.123456789!2d-101.6670!3d21.1192!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842b7411d7653533%3A0x8ef69d2453748217!2sHS%20HOTSSON%20Hotel%20Le%C3%B3n!5e0!3m2!1ses-419!2smx!4v1698701234567!5m2!1ses-419!2smx"
+          width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" style="transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)';"
+                onmouseout="this.style.transform='scale(1)';">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .map-responsive {
+      position: relative;
+      padding-bottom: 56.25%;
+      /* relación 16:9 */
+      height: 0;
+      overflow: hidden;
+    }
+
+    .map-responsive iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  </style>
+
+
+  <!--
+  <div class="carousel-item">
+            <img src="images\foto_segundo_congreso_13.jpeg" class="d-block w-100" alt="Foto">
+          </div>
+  <div class="carousel-item">
+    <img src="images\foto_segundo_congreso_7.jpeg" class="d-block w-100" alt="Foto">
+  </div>
+  <div class="carousel-item">
+    <img src="images\foto_segundo_congreso_9.jpeg" class="d-block w-100" alt="Foto">
+  </div>
+  <div class="carousel-item">
+    <img src="images\foto_segundo_congreso_11.jpeg" class="d-block w-100" alt="Foto">
+  </div>
+  
+  <div class="carousel-item">
+    <img src="images\foto_segundo_congreso_14.jpeg" class="d-block w-100" alt="Foto">
+  </div>
+        -->
+
+  <!-- REGISTRO (FORM + VALIDATION + TOAST) -->
+  <section id="registro" class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-4">Registro</h2>
+      <!-- Centered, Responsive Image -->
+
+      <h3>¡Sé parte del encuentro más inspirador del año!</h3>
+      <p>Participa en el Congreso de Ingerniería, el evento que reúne a líderes, investigadores y profesionales para
+        compartir experiencias, innovaciones y nuevas perspectivas en el diseño, la inteligencia y la colaboración.
+
+        Completa el formulario para asegurar tu lugar y recibir toda la información sobre las charlas, talleres y
+        actividades especiales.</p>
+      <div class="mt-5">
+        <img src="images/directores.jpg" class="img-fluid rounded shadow" alt="Directores del congreso">
+      </div>
+
+      <form class="row g-3 justify-content-center needs-validation" novalidate>
+        <div class="col-md-5">
+          <label class="form-label">Nombre</label>
+          <input type="text" class="form-control" required>
+          <div class="invalid-feedback">Ingresa tu nombre.</div>
+        </div>
+        <div class="col-md-5">
+          <label class="form-label">Correo</label>
+          <input type="email" class="form-control" required>
+          <div class="invalid-feedback">Correo inválido.</div>
+        </div>
+        <div class="col-12">
+          <button class="btn btn-success px-4" type="submit">Enviar</button>
+        </div>
+      </form>
+
+
+
+      <!-- Toast -->
+      <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+        <div id="toastOk" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+          <div class="toast-header">
+            <strong class="me-auto">Registro</strong>
+            <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+          </div>
+          <div class="toast-body">¡Registro enviado con éxito!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="py-4 bg-body-tertiary">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <nav aria-label="breadcrumb" class="mb-2 mb-md-0">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="#hero">Inicio</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Registro</li>
+        </ol>
+      </nav>
+      <small class="text-muted">© 2025 Universidad de León Congreso de Ingenierías
+      </small>
+    </div>
+  </footer>
+
+  <!-- MODAL DE CHARLA -->
+  <div class="modal fade" id="modalCharla1" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Detalles de la charla</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          La ciberseguridad es fundamental en el mundo digital moderno, ya que protege la privacidad personal, las
+          finanzas, la infraestructura crítica nacional (como redes eléctricas y hospitales) y la continuidad de las
+          operaciones empresariales frente a pérdidas financieras o daños a la reputación. En esta charla exploraremos
+          su importancia y las mejores prácticas para mantenernos seguros en línea.
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary" data-bs-dismiss="modal">Entendido</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalCharla2" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Detalles de la charla</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          La IA tiene un profundo impacto en la sociedad, transformando industrias enteras, mejorando la eficiencia y
+          creando nuevas oportunidades, pero también planteando desafíos éticos, como la privacidad de los datos, el
+          sesgo algorítmico y el futuro del empleo. En esta charla, exploraremos tanto los beneficios como las
+          preocupaciones asociadas con la adopción de la IA en nuestra vida diaria.
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary" data-bs-dismiss="modal">Entendido</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalCharla3" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Detalles de la charla</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          El futuro de la robótica se dirige hacia sistemas más inteligentes, autónomos y capaces de interactuar con
+          entornos no estructurados. La integración avanzada de la inteligencia artificial permite a los robots
+          aprender, adaptarse a situaciones cambiantes y colaborar de manera más efectiva con los seres humanos,
+          abriendo nuevas posibilidades en el cuidado de personas mayores, educación y servicios personales avanzados.
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary" data-bs-dismiss="modal">Entendido</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Validación Bootstrap + toast
+    (() => {
+      const form = document.querySelector('.needs-validation');
+      const toastEl = document.getElementById('toastOk');
+      const toast = toastEl ? new bootstrap.Toast(toastEl) : null;
+
+      form?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!form.checkValidity()) {
+          e.stopPropagation();
+        } else {
+          toast?.show();
+          form.reset();
+          form.classList.remove('was-validated');
+          return;
+        }
+        form.classList.add('was-validated');
+      });
+
+      // Toggle dark / light
+      const btnTheme = document.getElementById('toggleTheme');
+      btnTheme?.addEventListener('click', () => {
+        const html = document.documentElement;
+        html.setAttribute('data-bs-theme', html.getAttribute('data-bs-theme') === 'light' ? 'dark' : 'light');
+      });
+    })();
+  </script>
+</body>
+
+</html>
