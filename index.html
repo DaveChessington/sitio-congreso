@@ -6,6 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Congreso de Ingenierías</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
 </head>
 
 <body>
@@ -15,7 +17,7 @@
       <!-- Brand / Logo -->
       <a class="navbar-brand fw-bold d-flex align-items-center" href="#" style="transition: transform 0.3s ease;"
         onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
-        <img src="images/udl.png" class="img-fluid me-2" style="max-height: 40px;" alt="UDL logo">
+        <img src="images/UDL_LogotipoNegro.png" class="img-fluid me-2" style="max-height: 40px;" alt="UDL logo">
         5to Congreso de Ingenierías
       </a>
 
@@ -43,19 +45,23 @@
                 onmouseout="this.style.transform='scale(1)';">Participantes</a></li>
             <li class="nav-item"><a class="nav-link" href="#charlas" style="transition: transform 0.3s ease;"
                 onmouseover="this.style.transform='scale(1.05)';"
-                onmouseout="this.style.transform='scale(1)';">Charlas</a></li>
+                onmouseout="this.style.transform='scale(1)';">Conferencias</a></li>
             <li class="nav-item"><a class="nav-link" href="#agenda" style="transition: transform 0.3s ease;"
                 onmouseover="this.style.transform='scale(1.05)';"
                 onmouseout="this.style.transform='scale(1)';">Agenda</a></li>
-            <li class="nav-item"><a class="nav-link" href="#speakers" style="transition: transform 0.3s ease;"
+            <li class="nav-item"><a class="nav-link" href="#talleres" style="transition: transform 0.3s ease;"
                 onmouseover="this.style.transform='scale(1.05)';"
-                onmouseout="this.style.transform='scale(1)';">Speakers</a></li>
-                <li class="nav-item"><a class="nav-link" href="#ubicacion" style="transition: transform 0.3s ease;"
+                onmouseout="this.style.transform='scale(1)';">Talleres</a></li>
+            <li class="nav-item"><a class="nav-link" href="#ubicacion" style="transition: transform 0.3s ease;"
                 onmouseover="this.style.transform='scale(1.05)';"
                 onmouseout="this.style.transform='scale(1)';">Ubicación</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq" style="transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)';"
+                onmouseout="this.style.transform='scale(1)';">Preguntas</a></li>
             <li class="nav-item"><a class="nav-link" href="#registro" style="transition: transform 0.3s ease;"
                 onmouseover="this.style.transform='scale(1.05)';"
                 onmouseout="this.style.transform='scale(1)';">Registro</a></li>
+
           </ul>
         </div>
       </div>
@@ -149,57 +155,126 @@
 
     </div>
   </section>
-  <section id="participantes">
-    <div class="container text-center py-5" style="background-color: #3da88f; color: #fff;">
 
-      <div class="row text-center">
-        <h2 class="mb-2">5to Congreso de Ingenierías</h2>
-        <p class="lead mb-1">28 de Noviembre de 2025 | Universidad de León, Guanajuato</p>
-        <p class="mb-4">Explora las últimas tendencias en ingeniería, diseño y tecnología en un evento único que reúne a
-          expertos y profesionales del sector.</p>
+<section id="participantes">
+  <div class="container text-center py-5" style="background-color: #3da88f; color: #fff;">
+    
+    <!-- 🏛️ Encabezado principal -->
+    <div class="row text-center">
+      <h2 class="mb-2">5to Congreso de Ingenierías</h2>
+      <p class="lead mb-1">28 de Noviembre de 2025 | Universidad de León, Guanajuato</p>
+      <p class="mb-4">
+        Explora las últimas tendencias en ingeniería, diseño y tecnología en un evento único que reúne a
+        expertos y profesionales del sector.
+      </p>
+    </div>
 
-      </div>
+    <!-- 🌄 Imagen + botón de descarga -->
+    <div class="text-center">
+      <img src="images/5to_congreso.jpeg"
+           alt="Imagen del 5to Congreso"
+           class="img-fluid rounded shadow mb-3"
+           style="width: 400px; cursor: pointer; transition: transform 0.3s ease;"
+           onclick="expandirImagen(this)">
 
-
-
-      <img src="images/5to_congreso.jpeg" class="img-fluid rounded shadow mb-4" alt="Imagen del 5to Congreso"
-        style="transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)';"
-        onmouseout="this.style.transform='scale(1)';">
-
-      <h2 class="mt-4">Carreras Participantes</h2>
-
-
-      <div class="d-flex flex-wrap justify-content-center gap-3">
-        <a href="https://www.universidaddeleon.edu.mx/educacion/licenciaturas/ingenieria-electromecanica-industrial"
-          class="text-white text-decoration-none d-flex align-items-center gap-2"
-          style="transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)';"
-          onmouseout="this.style.transform='scale(1)';">
-          <img src="images/electromecanica.png" alt="Ingeniería Electromecánica" style="height: 100px;"><br>
-          Ingeniería Electromecánica
-        </a>
-        <a href="https://www.universidaddeleon.edu.mx/educacion/licenciaturas/ingenieria-mecatronica"
-          class="text-white text-decoration-none d-flex align-items-center gap-2"
-          style="transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)';"
-          onmouseout="this.style.transform='scale(1)';">
-          <img src="images/mecatronica.png" alt="Ingeniería en Mecatrónica" style="height: 100px;">
-          Ingeniería en Mecatrónica
-        </a>
-        <a href="https://www.universidaddeleon.edu.mx/educacion/licenciaturas/ingenieria-en-computacion"
-          class="text-white text-decoration-none d-flex align-items-center gap-2"
-          style="transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)';"
-          onmouseout="this.style.transform='scale(1)';">
-          <img src="images/computación.png" alt="Ingeniería en Sistemas Computacionales" style="height: 100px;">
-          Ingeniería en Sistemas Computacionales
+      <!-- 📥 Botón de descarga debajo de la imagen -->
+      <div class="mt-2">
+        <a href="images/5to_congreso.jpeg"
+           download="Programa_Congreso.jpeg"
+           class="btn btn-primary">
+          <i class="bi bi-download"></i> Descargar información
         </a>
       </div>
     </div>
-  </section>
+
+    <!-- 🪟 Modal para imagen ampliada -->
+    <div id="modalImagen"
+         style="display:none; position:fixed; z-index:1000; left:0; top:0; width:100%; height:100%;
+                background-color:rgba(0,0,0,0.8); justify-content:center; align-items:center;"
+         onclick="cerrarModal()">
+      <img id="imagenExpandida"
+           style="max-width:90%; max-height:90%; border-radius:10px; box-shadow:0 0 20px rgba(0,0,0,0.5);">
+    </div>
+
+    <!-- 🔽 Congresos anteriores -->
+    <h2 class="mt-5">Congresos Anteriores</h2>
+    <div class="d-flex flex-wrap justify-content-center gap-3 mt-3">
+      <img src="images/4tocongreso.jpg" alt="4to Congreso" class="img-fluid rounded shadow mb-4"
+           style="width: 440px; cursor: pointer; transition: transform 0.3s ease;" onclick="expandirImagen(this)">
+      <img src="images/3ercongreso.jpg" alt="3er Congreso" class="img-fluid rounded shadow mb-4"
+           style="width: 440px; cursor: pointer; transition: transform 0.3s ease;" onclick="expandirImagen(this)">
+      <img src="images/2docongreso_edit.jpg" alt="2do Congreso" class="img-fluid rounded shadow mb-4"
+           style="width: 440px; cursor: pointer; transition: transform 0.3s ease;" onclick="expandirImagen(this)">
+    </div>
+
+    <!-- 🎓 Carreras participantes -->
+    <h2 class="mt-4">Carreras Participantes</h2>
+    <div class="d-flex flex-wrap justify-content-center gap-3 mt-3">
+
+      <a href="https://www.universidaddeleon.edu.mx/educacion/licenciaturas/ingenieria-electromecanica-industrial"
+         class="text-white text-decoration-none d-flex align-items-center gap-2"
+         style="transition: transform 0.3s ease;"
+         onmouseover="this.style.transform='scale(1.05)';"
+         onmouseout="this.style.transform='scale(1)';">
+         <img src="images/electromecanica.png" alt="Ingeniería Electromecánica" style="height: 100px;">
+         Ingeniería Electromecánica Industrial
+      </a>
+
+      <a href="https://www.universidaddeleon.edu.mx/educacion/licenciaturas/ingenieria-mecatronica"
+         class="text-white text-decoration-none d-flex align-items-center gap-2"
+         style="transition: transform 0.3s ease;"
+         onmouseover="this.style.transform='scale(1.05)';"
+         onmouseout="this.style.transform='scale(1)';">
+         <img src="images/mecatronica.png" alt="Ingeniería en Mecatrónica" style="height: 100px;">
+         Ingeniería en Mecatrónica
+      </a>
+
+      <a href="https://www.universidaddeleon.edu.mx/educacion/licenciaturas/ingenieria-en-computacion"
+         class="text-white text-decoration-none d-flex align-items-center gap-2"
+         style="transition: transform 0.3s ease;"
+         onmouseover="this.style.transform='scale(1.05)';"
+         onmouseout="this.style.transform='scale(1)';">
+         <img src="images/computación.png" alt="Ingeniería en Computación" style="height: 100px;">
+         Ingeniería en Computación
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- 💡 Script para modal -->
+<script>
+  function expandirImagen(img) {
+    const modal = document.getElementById("modalImagen");
+    const imagenExpandida = document.getElementById("imagenExpandida");
+    imagenExpandida.src = img.src;
+    modal.style.display = "flex";
+  }
+
+  function cerrarModal() {
+    document.getElementById("modalImagen").style.display = "none";
+  }
+</script>
+
+<!-- 💡 Script para abrir/cerrar imágenes -->
+<script>
+  function expandirImagen(img) {
+    const modal = document.getElementById("modalImagen");
+    const imagenExpandida = document.getElementById("imagenExpandida");
+    imagenExpandida.src = img.src;
+    modal.style.display = "flex";
+  }
+
+  function cerrarModal() {
+    document.getElementById("modalImagen").style.display = "none";
+  }
+</script>
 
   <!-- CHARLAS (CARDS EN GRID) -->
   <section id="charlas" class="py-5">
     <div class="container">
-      <h2 class="mb-4">Charlas destacadas <span class="badge text-bg-success" style="transition: transform 0.3s ease;"
-          onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">Nuevo</span>
+      <h2 class="mb-4">Conferencias <span class="badge text-bg-success" style="transition: transform 0.3s ease;"
+          onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">Destacado <i class="bi bi-star"></i></span>
       </h2>
       <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
         <!-- Repite esta card con contenido real -->
@@ -265,68 +340,95 @@
   </section>
 
   <!-- AGENDA (ACCORDION) -->
-  <section id="agenda" class="py-5 bg-light">
-    <div class="container ">
-      <h2 class="mb-4">Agenda y Cronograma</h2>
-      <p>Desde la inauguración hasta las conferencias, talleres y momentos de networking, cada bloque de la agenda te
-        permitirá aprovechar al máximo este evento, fomentando la colaboración, la innovación y la creatividad.
+ <section id="agenda" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="mb-4 text-center">Agenda y Cronograma</h2>
+    <p class="text-center mb-5">
+      Desde la inauguración hasta las conferencias, talleres y momentos de networking, cada bloque de la agenda te
+      permitirá aprovechar al máximo este evento, fomentando la colaboración, la innovación y la creatividad.
+      <br><br>
+      Consulta los horarios y detalles de cada actividad para organizar tu participación y no perderte ninguna de las
+      experiencias clave del congreso. ¡Prepárate para vivir un día lleno de inspiración y conocimiento!
+    </p>
 
-        Consulta los horarios y detalles de cada actividad para organizar tu participación y no perderte ninguna de las
-        experiencias clave del congreso. ¡Prepárate para vivir un día lleno de inspiración y conocimiento!</p>
-      <div class="accordion" id="agendaAcc">
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="day1h">
-            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#day1"
-              aria-expanded="true">28 de Noviembre de 2025</button>
-          </h2>
-          <div id="day1" class="accordion-collapse collapse show" data-bs-parent="#agendaAcc">
-            <div class="accordion-body">
-              <ul class="list-group">
-                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
-                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
-                  <span>7:00 am - 7:30 am Registro</span><span class="badge text-bg-secondary">Lobby</span>
-                </li>
-                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
-                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
-                  <span>7:45 am - 8:00 am Inauguración</span><span class="badge text-bg-info">Salón Principal</span>
-                </li>
-                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
-                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
-                  <span>8:00 am - 8:45 am Conferencia 1</span><span class="badge text-bg-info">Salón Principal</span>
-                </li>
-                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
-                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
-                  <span>9:00 am - 9:30 am Desayuno</span><span class="badge text-bg-info">Mesas</span>
-                </li>
-                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
-                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
-                  <span>9:45 am - 10:30 am Conferencia 2</span><span class="badge text-bg-info">Salón Principal</span>
-                </li>
-                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
-                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
-                  <span>10:45 am - 11:30 am Conferencia 3</span><span class="badge text-bg-info">Salón Principal</span>
-                </li>
-                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
-                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
-                  <span>11:45 am - 12:15 pm Receso</span><span class="badge text-bg-info">Alrededores</span>
-                </li>
-                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
-                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
-                  <span>12:15 am - 14:00 pm Talleres</span><span class="badge text-bg-info">Salas de Talleres</span>
-                </li>
-                <li class="list-group-item d-flex justify-content-between" style="transition: transform 0.3s ease;"
-                  onmouseover="this.style.transform='scale(1.05)';" onmouseout="this.style.transform='scale(1)';">
-                  <span>14:00 pm - 14:30 pm Clausura, Rifa y Toma de Fotografía</span><span
-                    class="badge text-bg-info">Lobby</span>
-                </li>
-              </ul>
-            </div>
+    <div class="accordion" id="agendaAcc">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="day1h">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#day1"
+            aria-expanded="true">
+            28 de Noviembre de 2025
+          </button>
+        </h2>
+
+        <div id="day1" class="accordion-collapse collapse show" data-bs-parent="#agendaAcc">
+          <div class="accordion-body">
+            <ul class="list-group">
+
+              <li class="list-group-item d-flex justify-content-between align-items-center agenda-item">
+                <span>7:00 am – 7:30 am Registro</span>
+                <span class="badge bg-secondary">Lobby</span>
+              </li>
+
+              <li class="list-group-item d-flex justify-content-between align-items-center agenda-item">
+                <span>7:45 am – 8:00 am Inauguración</span>
+                <span class="badge bg-info text-dark">Salón Principal</span>
+              </li>
+
+              <li class="list-group-item d-flex justify-content-between align-items-center agenda-item">
+                <span>8:00 am – 8:45 am Conferencia 1</span>
+                <span class="badge bg-info text-dark">Salón Principal</span>
+              </li>
+
+              <li class="list-group-item d-flex justify-content-between align-items-center agenda-item">
+                <span>9:00 am – 9:30 am Desayuno</span>
+                <span class="badge bg-warning text-dark">Mesas</span>
+              </li>
+
+              <li class="list-group-item d-flex justify-content-between align-items-center agenda-item">
+                <span>9:45 am – 10:30 am Conferencia 2</span>
+                <span class="badge bg-info text-dark">Salón Principal</span>
+              </li>
+
+              <li class="list-group-item d-flex justify-content-between align-items-center agenda-item">
+                <span>10:45 am – 11:30 am Conferencia 3</span>
+                <span class="badge bg-info text-dark">Salón Principal</span>
+              </li>
+
+              <li class="list-group-item d-flex justify-content-between align-items-center agenda-item">
+                <span>11:45 am – 12:15 pm Receso</span>
+                <span class="badge bg-light text-dark border">Alrededores</span>
+              </li>
+
+              <li class="list-group-item d-flex justify-content-between align-items-center agenda-item">
+                <span>12:15 pm – 2:00 pm Talleres</span>
+                <span class="badge bg-success">Salas de Talleres</span>
+              </li>
+
+              <li class="list-group-item d-flex justify-content-between align-items-center agenda-item">
+                <span>2:00 pm – 2:30 pm Clausura, Rifa y Fotografía</span>
+                <span class="badge bg-primary">Lobby</span>
+              </li>
+
+            </ul>
           </div>
         </div>
-        <!-- Día 2... -->
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- 💡 CSS for hover animation -->
+<style>
+  .agenda-item {
+    transition: all 0.3s ease;
+  }
+
+  .agenda-item:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 2;
+  }
+</style>
 
   <!-- SPEAKERS (LIST O CARDS) -->
   <section id="talleres" class="py-5">
@@ -546,17 +648,17 @@
   </section>
 
 
-  
+
   <section id="ubicacion" class="py-5">
     <div class="container">
       <h2 class="mb-4 text-center">Ubicación</h2>
-      <p class="text-center">Boulevard Adolfo López Mateos 1102 Ote., León de los Aldama, Guanajuato</p>
+      <p class="text-center"><i class="bi bi-geo-alt-fill"></i> Boulevard Adolfo López Mateos 1102 Ote., León de los Aldama, Guanajuato</p>
       <div class="map-responsive">
         <iframe
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.123456789!2d-101.6670!3d21.1192!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842b7411d7653533%3A0x8ef69d2453748217!2sHS%20HOTSSON%20Hotel%20Le%C3%B3n!5e0!3m2!1ses-419!2smx!4v1698701234567!5m2!1ses-419!2smx"
-          width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" style="transition: transform 0.3s ease;"
-                onmouseover="this.style.transform='scale(1.05)';"
-                onmouseout="this.style.transform='scale(1)';">
+          width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+          style="transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)';"
+          onmouseout="this.style.transform='scale(1)';">
         </iframe>
       </div>
     </div>
@@ -580,6 +682,89 @@
       border: 0;
     }
   </style>
+
+  <section id="faq">
+    <div class="container text-center">
+      <h2>Preguntas Frecuentes (FAQ)</h2>
+      <div class="accordion" id="accordionExample">
+
+        <!-- FAQ 1 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+              aria-expanded="true" aria-controls="collapseOne">
+              ¿Quiénes pueden asistir al congreso?
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              El congreso está diseñado principalmente para estudiantes de ingeniería, docentes, investigadores y
+              profesionales del sector. <strong>Está abierto al público interesado</strong>, aunque el contenido está
+              enfocado en la comunidad académica y de la industria.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              ¿Cuál es el costo de inscripción y qué incluye?
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              Los costos son variables. Generalmente, hay una cuota de recuperación que incluye acceso a todas las
+              ponencias, talleres (sujeto a disponibilidad y cupo), material del evento y, a veces, un certificado de
+              asistencia. Los estudiantes de la UDL suelen tener una tarifa preferencial.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+              ¿Cuándo y dónde se realizará el próximo congreso?
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              Las fechas y sedes varían para cada edición y a menudo son específicas para cada campus de la UDL (León,
+              Salamanca, etc.). La sede puede ser un auditorio universitario, un hotel local o un centro de
+              convenciones. La información actualizada se publica en las redes sociales y el sitio web de la universidad
+              meses antes del evento.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingFour">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+              ¿Se otorgan constancias de asistencia?
+            </button>
+          </h2>
+          <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              Sí, generalmente se proporciona una constancia o certificado digital a los asistentes que cumplen con los
+              requisitos de registro y participación en el evento.
+              Para detalles específicos del 5to Congreso (que se espera para 2026), se recomienda estar atento a los
+              anuncios oficiales de la UDL.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
 
 
   <!--
@@ -616,22 +801,59 @@
       <div class="mt-5">
         <img src="images/directores.jpg" class="img-fluid rounded shadow" alt="Directores del congreso">
       </div>
-
       <form class="row g-3 justify-content-center needs-validation" novalidate>
+        <!-- Nombre -->
         <div class="col-md-5">
-          <label class="form-label">Nombre</label>
-          <input type="text" class="form-control" required>
+          <label class="form-label" for="nombre">Nombre</label>
+          <input type="text" class="form-control" id="nombre" required placeholder="Nombre">
           <div class="invalid-feedback">Ingresa tu nombre.</div>
         </div>
+
+        <!-- Correo -->
         <div class="col-md-5">
-          <label class="form-label">Correo</label>
-          <input type="email" class="form-control" required>
+          <label class="form-label" for="correo">Correo</label>
+          <input type="email" class="form-control" id="correo" required placeholder="mail@example.com">
           <div class="invalid-feedback">Correo inválido.</div>
         </div>
-        <div class="col-12">
+
+        <!-- Carrera -->
+        <div class="col-md-5">
+          <label class="form-label" for="carrera">Carrera</label>
+          <select id="carrera" class="form-select" onchange="mostrarSeleccion('carrera', 'resultadoCarrera')">
+            <option value="" selected disabled>Selecciona una carrera</option>
+            <option value="Ingeniería en Computación">Ingeniería en Computación</option>
+            <option value="Ingeniería Electromecánica Industrial">Ingeniería Electromecánica Industrial</option>
+            <option value="Ingeniería Mecatrónica">Ingeniería Mecatrónica</option>
+          </select>
+          <p id="resultadoCarrera" class="mt-2 text-muted"></p>
+        </div>
+
+        <!-- Plantel -->
+        <div class="col-md-5">
+          <label class="form-label" for="plantel">Plantel</label>
+          <select id="plantel" class="form-select" onchange="mostrarSeleccion('plantel', 'resultadoPlantel')">
+            <option value="" selected disabled>Selecciona un plantel</option>
+            <option value="Plantel A">Plantel Torres Landa</option>
+            <option value="Plantel B">Plantel Juarez</option>
+            <option value="Plantel C">Plantel Reforma</option>
+            <option value="Plantel C">Plantel Paraisos</option>
+          </select>
+          <p id="resultadoPlantel" class="mt-2 text-muted"></p>
+        </div>
+
+        <!-- Botón -->
+        <div class="col-12 text-center">
           <button class="btn btn-success px-4" type="submit">Enviar</button>
         </div>
       </form>
+
+      <script>
+        function mostrarSeleccion(selectId, resultId) {
+          const valor = document.getElementById(selectId).value;
+          document.getElementById(resultId).textContent = "Seleccionaste: " + valor;
+        }
+      </script>
+
 
 
 
@@ -647,6 +869,8 @@
       </div>
     </div>
   </section>
+
+
 
 
   <!-- FOOTER -->
